@@ -64,7 +64,7 @@ The SASM debugging session completed. Screenshot evidence is pending upload to d
 
 ## E. Instructions to Assemble and Run
 1. Open SASM and select NASM and x64 in the build settings.
-2. Open numeric_inspector.asm.
+2. Open numeric_i1nspector.asm.
 3. Build and run the program.
 4. Start debugging and use F10 to step through instructions.
 5. Inspect registers after loading values. Open the memory panel and add the saved and result variables as quadwords.
