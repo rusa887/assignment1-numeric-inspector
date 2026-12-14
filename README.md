@@ -43,8 +43,8 @@ The signed result -29 is 0xFFFFFFFFFFFFFFE3. All listed results match the expect
 
 Open src/numeric_i1nspector.asm in SASM. Select NASM and x64 in the settings, then build and run. Start debugging and step through the instructions. Check the register and memory windows before the program finishes.
 
-## 6. Reflection (draft)
+## 6. Reflection
 
-This task helped me understand how registers and memory work together. In assembly, I need to choose the correct data size and move values myself, unlike in Python. The debugger makes it easier to see what happens after each instruction.
+This was my first time working with assembly language. The most difficult part was understanding the code and how instructions such as ADD, SUB, IMUL and DIV work. I learned that registers such as RAX, RBX and RDX can hold values and intermediate results, while memory can store data and the final results.
 
-The main challenges were checking memory values and understanding how division and negative numbers work. [Edit this paragraph to describe your own experience.]
+I think assembly is an important language to study because it helps us understand how computers work at a lower level. Using the SASM debugger helped me understand the program better. I still do not understand everything completely, so I need more practice with registers, memory and assembly instructions.
